@@ -1,0 +1,75 @@
+body{
+    background-color: #f2a90013;
+}
+.container-fluid{
+    padding: 25px 65px;
+}
+.bigcontainer{
+    padding: 20px 0;
+}
+.col1{
+    padding: 10px;
+}
+.col2{
+    background-color: #f9e6a86b;
+    margin: 20px;
+    padding: 20px;
+}
+.col3{
+    margin: 20px;
+    padding: 20px;
+}
+.row{
+    margin: 30px 0 30px 0;
+}
+.breadimg{
+    width: 80%;
+    margin: 0 0 0 12%;
+}
+.content{
+    padding: 0 50px;
+}
+.topcontent{
+    text-align: center;
+    margin-top: 18%;
+    font-size: 34px;
+}
+li{
+    font-size: 18px;
+    font-weight: 600;
+    padding: 0 0 0 20;
+}
+.card{
+    margin: 0 0 0 25px;
+    width: 90%;
+}
+.cardbutton{
+    text-decoration: none;
+    text-align: center;
+    color: black;
+}
+.card-title{
+    font-size: 18px;
+    
+    padding: 10px;
+}
+
+@media (max-width: 575.98px){
+.breadimg{
+    width: 100%;
+    margin: 0;
+}
+.topcontent{
+    margin-bottom: 25px;
+}
+
+.content{
+    text-align: center;
+}
+
+.card{
+    margin: 10px 0 10px 15px;
+}
+
+
+}

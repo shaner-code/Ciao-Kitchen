@@ -1,0 +1,62 @@
+.container-fluid{
+    padding: 25px 65px;
+    background-color: #f9e6a86b;
+}
+.content{
+    text-align: center;
+    margin: 30px;
+}
+li{
+    font-size: 18px;
+    font-weight: 600;
+    padding: 0 0 0 20;
+}
+.contact{
+    margin-bottom: 24px;
+}
+
+.contact-form{
+    background-color: #f2a90013;
+    padding: 56px 10%;
+    width: 80%;
+    margin: auto;
+    border-radius: 16px;
+}
+
+.form-label{
+    margin-top: 24px;
+    font-family: "Open Sans", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #232561;
+}
+.form-select{
+    margin: 5px 0 15px 0;
+}
+.submitbtn{
+    padding: 5px 20px;
+    background-color: #f2a9008e;
+    border-color: #f2a9008e;
+    border-radius: 10px;
+}
+
+textarea{
+    margin-bottom: 24px;
+}
+@media (max-width: 575.98px){
+.breadimg{
+    width: 100%;
+    margin: 0;
+}
+.topcontent{
+    margin-bottom: 25px;
+}
+
+.content{
+    text-align: center;
+}
+
+.card{
+    margin: 10px 0 10px 15px;
+}
+}
